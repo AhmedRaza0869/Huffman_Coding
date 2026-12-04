@@ -35,6 +35,6 @@ g++ -std=c++17 -o huffman main.cpp
 | docx, jpg, png, mp4, zip | Almost no benefit (already compressed) |
 
 ## Team
-- [Your Name]
+- Ahmed Raza
 - Abdullah Ali
 - Muhammad Ali
