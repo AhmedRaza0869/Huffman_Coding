@@ -1,0 +1,5 @@
+To Compile Manually:    g++ -std=c++17 -O2 -o huffman main.cpp MinHeap.cpp HuffmanTree.cpp
+To Compress:            .\huffman.exe compress input.txt output.huff --verbose
+To Restore:             .\huffman.exe decompress output.huff restored.txt
+To Compare:             fc.exe /b Data.txt restored.txt
+cd "Huffman Code"
